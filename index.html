@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en" data-glass="on">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SAN Graphic Store | Video Editing, Graphic Design &amp; AI Web Development</title>
+  <meta name="description" content="SAN Graphic Store offers professional video editing, graphic designing, AI web development and office work services. Order directly on WhatsApp.">
+  <meta name="theme-color" content="#07061a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SAN Graphic Store - Professional Multimedia &amp; Digital Solutions">
+  <meta property="og:description" content="Video editing, graphic design, AI web development and office work, all in one place.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" id="favicon">
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/extras.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <meta name="theme-color" content="#07061a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="SAN Store">
+  <script>
+    /* Apply saved Glass UI preference before first paint (no flash). */
+    (function () { try { if (localStorage.getItem('san_glass') === 'off') document.documentElement.setAttribute('data-glass', 'off'); } catch (e) {} document.documentElement.classList.add('js'); })();
+  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"SAN Graphic Store"}</script>
+
+  <!-- Firebase compat SDK: SAME version (9.17.1) as the original site. Realtime Database + Google Authentication are used; media uses Google Drive share links. -->
+  <script defer src="https://www.gstatic.com/firebasejs/9.17.1/firebase-app-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/9.17.1/firebase-database-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/9.17.1/firebase-auth-compat.js"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/catalog.js"></script>
+  <script defer src="js/firebase-init.js"></script>
+  <script defer src="js/utils.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/auth.js"></script>
+  <script defer src="js/pages.js"></script>
+  <script defer src="js/admin.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/extras.js"></script>
+  <script defer src="js/home-editor.js"></script>
+  <script defer src="js/pwa.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8l-5-5-5 5M12 3v12"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></symbol>
+      <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 001 1h2l5 4V6L6 10H4a1 1 0 00-1 1zM15 8a5 5 0 010 8M18 5a9 9 0 010 14"/></symbol>
+      <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></symbol>
+      <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M22 8l-6 4 6 4z"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18zM2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+      <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.6 13.4l-7.2 7.2a2 2 0 01-2.8 0L2 12V2h10l8.6 8.6a2 2 0 010 2.8z"/><circle cx="7" cy="7" r="1.5"/></symbol>
+      <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path stroke="none" fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24"><path stroke="none" fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></symbol>
+      <symbol id="i-youtube" viewBox="0 0 24 24"><path stroke="none" fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+      <symbol id="i-telegram" viewBox="0 0 24 24"><path stroke="none" fill="#26A5E4" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2l10 5-10 5L2 7zM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="i-landmark" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-7 10 7z"/></symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 002 1.6h9.7a2 2 0 002-1.6L23 6H6"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.9M16 3.1a4 4 0 010 7.8"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></symbol>
+      <symbol id="i-google" viewBox="0 0 24 24"><path stroke="none" fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path stroke="none" fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path stroke="none" fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path stroke="none" fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 01-3.4 0"/></symbol>
+      <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 010-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 010 5"/></symbol>
+      <symbol id="i-package" viewBox="0 0 24 24"><path d="M21 16V8l-9-5-9 5v8l9 5zM3.3 7.5L12 12.5l8.7-5M12 22V12.5"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+      <symbol id="i-reply" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5M4 9h10a6 6 0 016 6v5"/></symbol>
+      <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M4.9 4.9l14.2 14.2"/></symbol>
+    </defs>
+  </svg>
+
+  <div id="fbBanner" class="banner" role="alert" hidden></div>
+  <div id="installBar" class="install-bar" hidden><span class="install-text"><b>SAN Graphic Store</b> app එක phone එකට install කරගන්න</span><button class="btn btn-primary btn-sm" type="button" id="installBtn">Download app</button>
+    <button class="btn btn-ghost btn-sm" type="button" id="notifyBtn" hidden>Turn on alerts</button><button class="icon-btn install-x" type="button" id="installClose" aria-label="Close">×</button></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a class="brand" href="#/home" aria-label="SAN Graphic Store - home">
+        <img data-logo src="assets/favicon.svg" alt="" width="40" height="40">
+        <span class="brand-text"><b>SAN</b> Graphic Store</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#/home" data-nav="home">Home</a>
+        <a href="#/services" data-nav="services">Services</a>
+        <a href="#/packages" data-nav="packages">Packages</a>
+        <a href="#/reviews" data-nav="reviews">Reviews</a>
+        <a href="#/contact" data-nav="contact">Contact &amp; Pay</a>
+        <a href="#/admin" data-nav="admin" hidden>Dashboard</a>
+        <a href="#/admin/notifications" class="admin-only-nav">Notifications</a>
+        <a href="#/notifications" data-nav="notifications" class="bell-nav" aria-label="Notifications"><svg class="icon" aria-hidden="true"><use href="#i-bell"></use></svg><span id="bellCount" hidden>0</span></a>
+        <a href="#/cart" data-nav="cart" class="cart-nav">Cart <span id="cartCount">0</span></a>
+      </nav>
+      <div class="nav-tools">
+        <div class="account-tools" id="accountTools" aria-live="polite">
+          <button class="google-login-btn" id="googleLoginBtn" type="button" data-action="signin" hidden><span class="google-mark"><svg class="icon" aria-hidden="true"><use href="#i-google"></use></svg></span><span>Continue with Google</span></button>
+          <div class="account-chip" id="accountChip" hidden><span class="account-avatar" id="accountAvatar">S</span><span class="account-email" id="accountEmail"></span><button class="account-logout" type="button" data-action="signout" title="Sign out" aria-label="Sign out">↗</button></div>
+          <button class="preview-toggle" id="previewToggle" type="button" role="switch" aria-checked="false" hidden><span>Admin panel</span><span class="switch-ui"><i></i></span></button>
+        </div>
+        <button class="glass-toggle" id="glassToggle" type="button" role="switch" aria-checked="true" title="Turn the glass effect on or off">
+          <span class="gt-label">Glass UI</span><span class="switch-ui" aria-hidden="true"><i></i></span><span class="sr-only gt-state">on</span>
+        </button>
+        <button class="icon-btn nav-burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="adminCenter" class="container" hidden></div>
+  <section id="authGate" class="auth-gate" hidden aria-labelledby="authGateTitle">
+    <div class="auth-card glass"><div class="auth-orbit"><span class="google-mark"><svg class="icon" aria-hidden="true"><use href="#i-google"></use></svg></span></div><span class="eyebrow">WELCOME TO SAN</span><h1 id="authGateTitle">Your creative space starts here</h1><p>Continue securely with your Google account to explore services, manage your orders and connect with SAN Graphic Store.</p><button class="google-login-btn google-login-large" type="button" data-action="signin"><span class="google-mark"><svg class="icon" aria-hidden="true"><use href="#i-google"></use></svg></span><span>Continue with Google</span><span class="login-arrow">→</span></button><small>Secure sign-in powered by Google</small></div>
+  </section>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ================= HOME ================= -->
+    <section class="page is-active" id="page-home" data-page="home">
+      <div class="container hero">
+        <div class="hero-copy">
+          <span class="pill"><i class="dot"></i> <span data-hc="pill">Professional Multimedia &amp; Digital Solutions</span></span>
+          <h1 id="heroH" data-hc="heroH">Design, video &amp; web solutions that make your brand <span class="grad-text">stand out</span></h1>
+          <p class="lead" id="heroP" data-hc="heroP">SAN Graphic Store brings professional video editing, graphic design, AI web development and office work together in one place, ordered in minutes on WhatsApp.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="#/contact" data-hc-href="ctaAHref"><span data-hc="ctaA">Get Started</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn-ghost btn-lg" href="#/services" data-hc-href="ctaBHref"><span data-hc="ctaB">Explore Services</span></a>
+          </div>
+          <ul class="hero-points">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> <span data-hc="pt1">Order directly on WhatsApp</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> <span data-hc="pt2">Clear, upfront pricing</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> <span data-hc="pt3">Custom work on request</span></li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hv-core"><i class="hv-glow"></i><div class="hv-ring r1"><b></b></div><div class="hv-ring r2"><b></b></div><div class="hv-ring r3"><b></b></div><div class="hv-logo"><img id="heroImg" data-hc-src="heroImg" src="assets/favicon.svg" alt="" width="96" height="96"></div>
+  <div class="float-card fc1 glass"><svg class="icon"><use href="#i-video"></use></svg><span data-hc="fc1">Video Editing</span></div>
+  <div class="float-card fc2 glass"><svg class="icon"><use href="#i-pen"></use></svg><span data-hc="fc2">Graphic Design</span></div>
+  <div class="float-card fc3 glass"><svg class="icon"><use href="#i-code"></use></svg><span data-hc="fc3">AI Web Dev</span></div>
+  <div class="float-card fc4 glass"><svg class="icon"><use href="#i-briefcase"></use></svg><span data-hc="fc4">Office Works</span></div>
+          </div>
+        </div>
+      </div>
+
+      <section class="section tight" id="adsSection" hidden aria-label="Advertisements"><div class="container" id="adsMount"></div></section>
+
+      <section class="section tight" id="offersSection" hidden aria-label="Special offers"><div class="container" id="offersMount"></div></section>
+
+      <section class="section" id="homePkgSection" aria-labelledby="homePkgTitle" hidden>
+        <div class="container">
+          <div class="section-head reveal"><span class="eyebrow" data-hc="pkgEy">Packages</span><h2 id="homePkgTitle" data-hc="pkgT">Popular packages</h2><p data-hc="pkgP">Bundled services at a better value. Add a whole package to your cart in one tap.</p></div>
+          <div class="pkg-showcase" id="homePkgGrid"></div>
+          <div class="center reveal"><a class="btn btn-ghost" href="#/packages">View all packages <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="featTitle">
+        <div class="container">
+          <div class="section-head reveal"><span class="eyebrow" data-hc="featEy">Featured</span><h2 id="featTitle" data-hc="featT">Popular services</h2><p data-hc="featP">A selection of what we do best. Open any service for details or order straight away.</p></div>
+          <div class="cards-grid" id="featuredGrid"></div>
+          <div class="center reveal"><a class="btn btn-ghost" href="#/services">View all services <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="catTitle">
+        <div class="container">
+          <div class="section-head reveal"><span class="eyebrow" data-hc="catEy">Categories</span><h2 id="catTitle" data-hc="catT">What are you looking for?</h2><p data-hc="catP">Pick a category and browse ready-to-order services.</p></div>
+          <div class="cat-grid" id="categoryCards"></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="whyTitle">
+        <div class="container">
+          <div class="section-head reveal"><span class="eyebrow" data-hc="whyEy">Why choose us</span><h2 id="whyTitle" data-hc="whyT">Built around your project</h2></div>
+          <div class="why-grid">
+            <div class="card why reveal"><span class="ic"><svg class="icon"><use href="#i-layers"></use></svg></span><h3 data-hc="wc1t">One place, many skills</h3><p data-hc="wc1p">Video, graphics, web and office work handled by one team, so your brand stays consistent.</p></div>
+            <div class="card why reveal"><span class="ic"><svg class="icon"><use href="#i-message"></use></svg></span><h3 data-hc="wc2t">Direct communication</h3><p data-hc="wc2p">Talk to us directly on WhatsApp. No forms, no waiting on tickets.</p></div>
+            <div class="card why reveal"><span class="ic"><svg class="icon"><use href="#i-tag"></use></svg></span><h3 data-hc="wc3t">Transparent pricing</h3><p data-hc="wc3p">Prices are listed on every service, so you know what to expect before you order.</p></div>
+            <div class="card why reveal"><span class="ic"><svg class="icon"><use href="#i-pen"></use></svg></span><h3 data-hc="wc4t">Custom requests</h3><p data-hc="wc4p">Need something special? Describe it in your order note and we will work with you.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="revTitle">
+        <div class="container">
+          <div class="section-head reveal"><span class="eyebrow" data-hc="revEy">Reviews</span><h2 id="revTitle" data-hc="revT">What customers say</h2></div>
+          <div class="cards-grid" id="homeReviews"></div>
+          <div class="center reveal"><a class="btn btn-ghost" href="#/reviews">Read all reviews</a></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="ctaTitle">
+        <div class="container">
+          <div class="cta-band glass reveal">
+            <div><h2 id="ctaTitle" data-hc="ctaT">Ready to start your project?</h2><p data-hc="ctaP">Send us a message and tell us what you need.</p></div>
+            <div class="cta-actions">
+              <a class="btn btn-wa btn-lg" data-wa="Hello SAN Graphic Store, I would like to know more about your services." href="#/contact" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg> <span data-hc="ctaW">Chat on WhatsApp</span></a>
+              <a class="btn btn-ghost btn-lg" href="#/contact" data-hc-href="ctaCHref"><span data-hc="ctaC">Contact &amp; payment</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="page" id="page-services" data-page="services">
+      <div class="container section">
+        <div class="section-head"><span class="eyebrow">Services</span><h1 class="h2">Browse our services</h1><p>Search by name or filter by category.</p></div>
+        <div class="toolbar sticky-tools">
+          <div class="search-box"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+            <input id="svcSearch" type="search" placeholder="Search services..." aria-label="Search services" autocomplete="off"></div>
+        </div>
+        <div class="chips" id="svcChips" role="group" aria-label="Filter by category"></div>
+        <p class="muted count" id="svcCount" aria-live="polite"></p>
+        <div class="cards-grid" id="svcGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section class="page" id="page-reviews" data-page="reviews">
+      <div class="container section">
+        <div class="section-head"><span class="eyebrow">Reviews</span><h1 class="h2">Customer reviews</h1><p>Worked with us? Share your experience.</p></div>
+        <div class="reviews-layout">
+          <aside>
+            <div class="card pad summary" id="reviewSummary"></div>
+            <form class="card pad" id="reviewForm" novalidate>
+              <h3>Write a review</h3>
+              <div class="field"><label for="rvName">Your name</label><input id="rvName" name="name" type="text" maxlength="60" autocomplete="name" required></div>
+              <div class="field"><span class="label" id="rvRateLabel">Rating</span><div class="star-picker" id="starPicker" role="radiogroup" aria-labelledby="rvRateLabel"></div></div>
+              <div class="field"><label for="rvMsg">Message</label><textarea id="rvMsg" name="msg" rows="4" maxlength="500" required></textarea></div>
+              <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+              <p class="field-error" id="reviewErr" role="alert"></p>
+              <button class="btn btn-primary btn-block" type="submit">Post review</button>
+            </form>
+          </aside>
+          <div class="review-list" id="reviewList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="page" id="page-contact" data-page="contact">
+      <div class="container section">
+        <div class="section-head"><span class="eyebrow">Contact</span><h1 class="h2">Contact &amp; payment</h1><p>Reach us on your favourite platform.</p></div>
+        <div class="contact-grid" id="contactCards"></div>
+        <div class="card pad bank reveal">
+          <div class="bank-head"><span class="ic"><svg class="icon"><use href="#i-landmark"></use></svg></span><h2>Bank details</h2>
+            <button class="btn btn-ghost btn-sm" type="button" id="bankCopy" data-action="copy" data-target="#bankDetails"><svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg> Copy</button></div>
+          <pre id="bankDetails" class="bank-body"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CUSTOMER CART ================= -->
+    <section class="page" id="page-cart" data-page="cart">
+      <div class="container section"><div class="section-head"><span class="eyebrow">YOUR ACCOUNT</span><h1 class="h2">Shopping cart &amp; checkout</h1><p>Your cart is saved to your Google account.</p></div><div id="cartContent"></div></div>
+    </section>
+
+    <!-- ================= PACKAGES ================= -->
+    <section class="page" id="page-packages" data-page="packages">
+      <div class="container section"><div class="section-head"><span class="eyebrow">Packages</span><h1 class="h2">Service packages</h1><p>Bundled services at a better value. Add a whole package to your cart in one tap.</p></div><div class="cards-grid" id="pkgGrid"></div></div>
+    </section>
+
+    <!-- ================= NOTIFICATIONS ================= -->
+    <section class="page" id="page-notifications" data-page="notifications">
+      <div class="container section"><div class="section-head"><span class="eyebrow">YOUR ACCOUNT</span><h1 class="h2">Notifications &amp; orders</h1><p>Order updates and announcements from SAN Graphic Store.</p></div><div id="notifContent"></div></div>
+    </section>
+
+    <!-- ================= ADMIN ================= -->
+    <section class="page" id="page-admin" data-page="admin">
+      <div class="container section"><div id="adminDash"></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot-grid">
+      <div>
+        <a class="brand" href="#/home"><img data-logo src="assets/favicon.svg" alt="" width="40" height="40" loading="lazy"><span class="brand-text"><b>SAN</b> Graphic Store</span></a>
+        <p class="muted" id="footerNoteText">Professional multimedia &amp; digital solutions.</p>
+      </div>
+      <div><h4>Explore</h4><ul class="foot-links"><li><a href="#/home">Home</a></li><li><a href="#/services">Services</a></li><li><a href="#/reviews">Reviews</a></li><li><a href="#/contact">Contact &amp; Pay</a></li></ul></div>
+      <div><h4>Connect</h4><div class="foot-social" id="footerSocial"></div></div>
+    </div>
+    <div class="container foot-bottom"><span>&copy; <span id="year"></span> SAN Graphic Store. All rights reserved.</span>
+      <span class="footer-secure-note">Secure Google sign-in</span></div>
+  </footer>
+
+  <div id="modalRoot"></div>
+  <div id="toastRoot" aria-live="polite" role="status"></div>
+</body>
+</html>
